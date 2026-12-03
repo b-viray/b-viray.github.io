@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://b-viray.github.io/projects/algebraicpoints.html</loc>
-    <lastmod>2026-12-02T08:20:43.212Z</lastmod>
-  </url>
-  <url>
     <loc>https://b-viray.github.io/research.html</loc>
-    <lastmod>2026-12-02T08:20:43.212Z</lastmod>
-  </url>
-  <url>
-    <loc>https://b-viray.github.io/NTseminar.html</loc>
-    <lastmod>2026-12-02T08:20:43.173Z</lastmod>
+    <lastmod>2026-12-03T12:59:06.216Z</lastmod>
   </url>
   <url>
     <loc>https://b-viray.github.io/communicatingmath.html</loc>
-    <lastmod>2026-12-02T08:20:43.182Z</lastmod>
+    <lastmod>2026-12-03T12:59:06.180Z</lastmod>
   </url>
   <url>
     <loc>https://b-viray.github.io/resources/talktips.html</loc>
-    <lastmod>2026-12-02T08:20:43.212Z</lastmod>
+    <lastmod>2026-12-03T12:59:06.216Z</lastmod>
+  </url>
+  <url>
+    <loc>https://b-viray.github.io/NTseminar.html</loc>
+    <lastmod>2026-12-03T12:59:06.173Z</lastmod>
   </url>
   <url>
     <loc>https://b-viray.github.io/index.html</loc>
-    <lastmod>2026-12-02T08:20:43.212Z</lastmod>
+    <lastmod>2026-12-03T12:59:06.215Z</lastmod>
+  </url>
+  <url>
+    <loc>https://b-viray.github.io/projects/algebraicpoints.html</loc>
+    <lastmod>2026-12-03T12:59:06.215Z</lastmod>
   </url>
 </urlset>

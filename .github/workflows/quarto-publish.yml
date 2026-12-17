@@ -22,14 +22,12 @@ jobs:
       contents: write
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0   # full history required by the Quarto publish action
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
-        with:
-          tinytex: true
 
       # Regenerates _arxiv-recent.qmd (the recent-papers list on the research
       # page). If arXiv is unreachable the script leaves the committed file
